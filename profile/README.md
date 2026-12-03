@@ -2,7 +2,7 @@
   <img src="banner.svg" alt="PhoenixHDX" width="820">
 </p>
 
-<!-- demo-gif -->
+<p align="center"><img src="media/demo.gif" alt="PhoenixHDX demo: web admin, screens and Windows installer" width="900"></p>
 
 <p align="center">
   <img alt="HDX 7000: supported" src="https://img.shields.io/badge/HDX_7000-supported-2ea44f">
@@ -59,7 +59,14 @@ replaces and verifies every byte it writes.
 
 ## Screenshots
 
-<!-- screenshots -->
+<table>
+<tr><td width="50%" align="center"><img src="media/02-inicio-es.png" alt="Home: modes and services"><br><sub>Home: modes and services</sub></td><td width="50%" align="center"><img src="media/03-sala-es.png" alt="Meeting room"><br><sub>Meeting room</sub></td></tr>
+<tr><td width="50%" align="center"><img src="media/04-camara-video-es.png" alt="Camera: video and PTZ (click to center, drag to zoom)"><br><sub>Camera: video and PTZ (click to center, drag to zoom)</sub></td><td width="50%" align="center"><img src="media/08-pantallas-entradas-es.png" alt="Screens: inputs, outputs and EDID"><br><sub>Screens: inputs, outputs and EDID</sub></td></tr>
+<tr><td width="50%" align="center"><img src="media/16-equipo-claves-es.png" alt="Every key and access in one place"><br><sub>Every key and access in one place</sub></td><td width="50%" align="center"><img src="media/20-sistema-estado-es.png" alt="System status and services"><br><sub>System status and services</sub></td></tr>
+<tr><td width="50%" align="center"><img src="media/24-inicio-en.png" alt="The web in English (also Spanish and Portuguese)"><br><sub>The web in English (also Spanish and Portuguese)</sub></td><td width="50%" align="center"><img src="media/34-instalador-detectado.png" alt="Windows installer: a Polycom HDX 7000 detected"><br><sub>Windows installer: a Polycom HDX 7000 detected</sub></td></tr>
+</table>
+
+<sub>Captured on the emulated unit (QEMU); live camera video needs the real hardware. Serial numbers, MACs and keys are blurred.</sub>
 
 ## Disclaimer
 
